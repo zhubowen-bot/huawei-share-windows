@@ -1,0 +1,23 @@
+# .NET 构建产物
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# 本地发布产物与安装包
+dist/
+
+# 逆向分析材料与探针工具（不公开）
+research/
+tools/
+
+# 零散本地文件
+host.obj
+testout.txt
+dotnet-install.ps1
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db

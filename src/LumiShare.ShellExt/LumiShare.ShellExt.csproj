@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>LumiShare.ShellExt</RootNamespace>
+    <AssemblyName>LumiShare.ShellExt</AssemblyName>
+    <!-- Explorer on 64-bit Windows is a 64-bit process, so the in-proc server must be x64. -->
+    <PlatformTarget>x64</PlatformTarget>
+    <Platforms>x64</Platforms>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <Version>1.0.0</Version>
+    <!-- AssemblyInfo.cs is maintained by hand (it carries the type-library GUID). -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Lets a plain dotnet SDK build this .NET Framework project without a locally
+         installed targeting pack. net472 (not net48) so the DLL also loads on
+         Windows 10 1809's inbox 4.7.2 runtime; newer runtimes load it in place.
+         The code deliberately uses only long-available framework APIs. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="All" />
+  </ItemGroup>
+
+</Project>

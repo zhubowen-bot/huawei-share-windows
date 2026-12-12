@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D53C2626-818D-4BBB-9CFF-B710A0D78A04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LumiShare.Core", "src\LumiShare.Core\LumiShare.Core.csproj", "{845ED5EA-18E2-4EAE-86D8-E18D7E0B3151}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LumiShare.App", "src\LumiShare.App\LumiShare.App.csproj", "{F0D9614A-3989-4797-8044-E1304D2BB548}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LumiShare.Cli", "src\LumiShare.Cli\LumiShare.Cli.csproj", "{FC0EC2EA-BADE-4BC1-9131-236AE46430CD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{539E70C5-281E-4EAD-83B7-D0D1CE08FF6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LumiShare.Tests", "tests\LumiShare.Tests\LumiShare.Tests.csproj", "{CED7EA63-C647-4685-B3A7-458BDB76D958}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LumiShare.Platform", "src\LumiShare.Platform\LumiShare.Platform.csproj", "{04C3F054-68A1-4352-92DE-E2904364992B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{845ED5EA-18E2-4EAE-86D8-E18D7E0B3151}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{845ED5EA-18E2-4EAE-86D8-E18D7E0B3151}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{845ED5EA-18E2-4EAE-86D8-E18D7E0B3151}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{845ED5EA-18E2-4EAE-86D8-E18D7E0B3151}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0D9614A-3989-4797-8044-E1304D2BB548}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0D9614A-3989-4797-8044-E1304D2BB548}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0D9614A-3989-4797-8044-E1304D2BB548}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0D9614A-3989-4797-8044-E1304D2BB548}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC0EC2EA-BADE-4BC1-9131-236AE46430CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC0EC2EA-BADE-4BC1-9131-236AE46430CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC0EC2EA-BADE-4BC1-9131-236AE46430CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC0EC2EA-BADE-4BC1-9131-236AE46430CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CED7EA63-C647-4685-B3A7-458BDB76D958}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CED7EA63-C647-4685-B3A7-458BDB76D958}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CED7EA63-C647-4685-B3A7-458BDB76D958}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CED7EA63-C647-4685-B3A7-458BDB76D958}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04C3F054-68A1-4352-92DE-E2904364992B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04C3F054-68A1-4352-92DE-E2904364992B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04C3F054-68A1-4352-92DE-E2904364992B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04C3F054-68A1-4352-92DE-E2904364992B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{845ED5EA-18E2-4EAE-86D8-E18D7E0B3151} = {D53C2626-818D-4BBB-9CFF-B710A0D78A04}
+		{F0D9614A-3989-4797-8044-E1304D2BB548} = {D53C2626-818D-4BBB-9CFF-B710A0D78A04}
+		{FC0EC2EA-BADE-4BC1-9131-236AE46430CD} = {D53C2626-818D-4BBB-9CFF-B710A0D78A04}
+		{CED7EA63-C647-4685-B3A7-458BDB76D958} = {539E70C5-281E-4EAD-83B7-D0D1CE08FF6D}
+		{04C3F054-68A1-4352-92DE-E2904364992B} = {D53C2626-818D-4BBB-9CFF-B710A0D78A04}
+	EndGlobalSection
+EndGlobal
